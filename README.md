@@ -12,7 +12,6 @@ Bem-vinda(o) ao meu GitHub! Atualmente, estou cursando o último ano do Ensino M
 - 🎯 Meu grande objetivo: Ingressar no bacharelado de **Ciência da Computação** em 2027.
 - 💼 Trabalho atualmente como monitora escolar enquanto me especializo para atuar como **Engenheira de Software** (foco em Web/Mobile).
 - 💻 Meu projeto recente de destaque foi um "Projeto Integrador" web, onde utilizei um servidor local, **Node.js e Supabase** para autenticação de usuários (OAuth).
-- 📱 Foco futuro: Aprender a linguagem **Swift** para entrar de cabeça no desenvolvimento iOS!
 
 ---
 
