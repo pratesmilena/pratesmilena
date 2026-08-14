@@ -2,7 +2,7 @@
 
 ### 👩‍💻 Desenvolvedora em formação e futura Engenheira de Software
 
-Bem-vinda(o) ao meu GitHub! Atualmente, estou cursando o último ano do Ensino Médio integrado ao **Técnico em Desenvolvimento de Sistemas**. Sou apaixonada por tecnologia e adoro criar soluções criativas, tanto no front-end quanto no back-end.
+Bem-vinda(o) ao meu GitHub! Atualmente, estou cursando o último ano do Ensino Médio integrado ao **Técnico em Desenvolvimento de Sistemas**. Sou apaixonada por tecnologia e adoro criar soluções criativas.
 
 ---
 
@@ -11,7 +11,7 @@ Bem-vinda(o) ao meu GitHub! Atualmente, estou cursando o último ano do Ensino M
 - 🎓 Concluindo o Técnico em **Desenvolvimento de Sistemas**.
 - 🎯 Meu grande objetivo: Ingressar no bacharelado de **Ciência da Computação** em 2027.
 - 💼 Trabalho atualmente como monitora escolar enquanto me especializo para atuar como **Engenheira de Software** (foco em Web/Mobile).
-- 💻 Meu projeto recente de destaque foi um "Projeto Integrador" web, onde utilizei um servidor local, **Node.js e Supabase** para autenticação de usuários (OAuth).
+- 💻 Meu projeto recente de destaque foi um Projeto Integrador (E-commerce Web), Desenvolvido em Node.js e Supabase, com foco em autenticação segura de usuários via OAuth e manipulação de banco de dados.
 
 ---
 
@@ -26,15 +26,6 @@ Bem-vinda(o) ao meu GitHub! Atualmente, estou cursando o último ano do Ensino M
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
----
-
-### 📊 Minhas Estatísticas
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=pratesmilena&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratesmilena&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="150" />
 </p>
 
 ---
