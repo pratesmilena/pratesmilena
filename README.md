@@ -1,6 +1,6 @@
-&#x20;\<div align="center">
-&#x20; \<img src="./assets/banner-milena.png" width="100%" alt="Milena Prates - Desenvolvedora Full Stack" />
-\</div>
+ <p align="center">
+  <img src="./assets/banner-milena.png" width="100%" alt="Milena Prates - Desenvolvedora Full Stack">
+</p>
 
 # Olá! Eu sou a Milena Prates
 
@@ -20,24 +20,39 @@ Bem-vinda(o) ao meu GitHub! Atualmente, estou cursando o último ano do Ensino M
 
 ### 💻 Projetos em destaque
 
-- [**SuriAgent**](https://github.com/pratesmilena/SuriAgent) — Trabalho de Conclusão de Curso (TCC) do Técnico em Desenvolvimento de Sistemas. Assistente virtual desenvolvido para a Escola Estadual República do Suriname, com consulta de horários escolares por turma e dia da semana e atendimento automatizado de dúvidas sobre a instituição. Projeto desenvolvido com HTML, CSS, JavaScript, Node.js, Express e Supabase.
+**[SuriAgent — Assistente Virtual Escolar](https://github.com/pratesmilena/SuriAgent)**
 
-- **Projeto Integrador — E-commerce Web** — Aplicação de comércio eletrônico desenvolvida com Node.js e Supabase, com foco em autenticação segura de usuários via OAuth e manipulação de banco de dados.
+Meu Trabalho de Conclusão de Curso (TCC) do Técnico em Desenvolvimento de Sistemas. Uma plataforma desenvolvida para a Escola Estadual República do Suriname, com consulta de horários escolares por turma e dia da semana e atendimento automatizado de dúvidas sobre a instituição.
+
+Tecnologias: HTML, CSS, JavaScript, Node.js, Express e Supabase.
+
+**Projeto Integrador — E-commerce Web**
+
+Aplicação de comércio eletrônico desenvolvida com Node.js e Supabase, com foco em autenticação segura de usuários via OAuth e manipulação de banco de dados.
 
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,nodejs,express,html,css,postgres,supabase,git&theme=dark](https://skillicons.dev/icons?i=python,nodejs,express,html,css,postgres,supabase,git\&theme=dark)" alt="Tecnologias e ferramentas" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,nodejs,express,html,css,postgres,supabase,git" alt="Tecnologias e ferramentas" />
+</p>
 
 ---
 
 ### 📫 Conecte-se comigo
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/milena-aparecida-prates-leite-4a3ab036b](https://www.linkedin.com/in/milena-aparecida-prates-leite-4a3ab036b)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/milena-aparecida-prates-leite-4a3ab036b">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar no LinkedIn">
+  </a>
+  <a href="https://github.com/pratesmilena">
+    <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="Meu GitHub">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Transformando ideias em código e construindo meu caminho na tecnologia.\</i>
-\</p>
+<p align="center">
+  <i>Transformando ideias em código e construindo meu caminho na tecnologia.</i>
+</p>
