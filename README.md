@@ -1,5 +1,5 @@
  <p align="center">
-  <img src="./assets/banner-milena.png" width="100%" alt="Milena Prates - Desenvolvedora Full Stack">
+  <img src="./assets/banner-milena.svg" width="100%" alt="Milena Prates - Full Stack Developer">
 </p>
 
 # Olá! Eu sou a Milena Prates
