@@ -43,7 +43,7 @@ Aplicação de comércio eletrônico desenvolvida com Node.js e Supabase, com fo
 ### 📫 Conecte-se comigo
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/milena-aparecida-prates-leite-4a3ab036b">
+  <a href="www.linkedin.com/in/milena-aparecida-p-4a3ab036b">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar no LinkedIn">
   </a>
   <a href="https://github.com/pratesmilena">
